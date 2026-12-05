@@ -68,4 +68,4 @@ Optional metrics are also accepted: `co2` (ppm), `tvoc` (ppb) and `pressure` (hP
 | [atmosmonitor](https://github.com/Hancie123/atmosmonitor) | Laravel backend: issues device tokens (Admin → Devices) |
 | [atmosmonitor-services](https://github.com/Hancie123/atmosmonitor-services) | Gateway and ingestion service that receive this firmware's telemetry |
 | [atmosmonitor-frontend](https://github.com/Hancie123/atmosmonitor-frontend) | React SPA (public site and admin panel) |
-| [atmosmonitor-infra](https://github.com/Hancie123/atmosmonitor-infra) | Azure / AWS deployment. Point `ATMOS_API_URL` at the deployed gateway |
+| [atmosmonitor-infra](https://github.com/Hancie123/atmosmonitor-infra) | Kubernetes deployment on Azure (AKS). Point `ATMOS_API_URL` at the deployed gateway |
